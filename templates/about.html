@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<section class="mh-about" id="mh-about">
+            <div class="container">
+                <div class="row section-separator">
+                    <div class="col-sm-12 col-md-6">
+                        <div class="mh-about-img shadow-2 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.4s">
+                            <img src="{% static 'images/dev_cartoon.png' %}" alt="" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-6">
+                        <div class="mh-about-inner">
+                            <h2 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.1s">O'zim haqimda | About</h2>
+                            <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">Men Akobir Ortiqov, Toshkent Davlat Sharqshunoslik Universiteti, Iqtisodiyot fakulteti talabasi. Moliyaviy tahlil va iqtisodiyotga qiziqishim bilan birga, Python va web-dasturlash bilan shug‘ullanaman. Kelajakda iqtisodiy tahlil va texnologiyalarni birlashtirib professional sifatida rivojlanishni maqsad qilganman.</p>
+                            <div class="mh-about-tag wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">
+                                <ul>
+                                    <li><span>Python</span></li>
+                                    <li><span>Django</span></li>
+                                    <li><span>Django Rest</span></li>
+                                    <li><span>Git</span></li>
+                                    <li><span>PostgresQL</span></li>
+                                </ul>
+                            </div>
+                            <a href="{% static 'documentation/Ortiqov_Akobir_Rezyume.pdf' %}" class="btn btn-fill wow fadeInUp" 
+                                data-wow-duration="0.8s" data-wow-delay="0.4s" download>
+                                Rezyumeni Yuklash  <i class="fa fa-download"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+{% endblock %}
